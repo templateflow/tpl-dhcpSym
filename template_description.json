@@ -19,12 +19,12 @@
     "Edwards AD",
     "Robinson EC"
   ],
-  "BIDSVersion": "1.8.0",
+  "BIDSVersion": "1.11.0",
   "Curators": [
     "Markiewicz CJ"
   ],
   "Identifier": "dhcpSym",
-  "License": "CC BY 4.0",
+  "License": "CC-BY-4.0",
   "Name": "dhcpSym spatiotemporal cortical surface atlas",
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.neuroimage.2018.06.018",
@@ -32,75 +32,143 @@
     "https://brain-development.org/brain-atlases/atlases-from-the-dhcp-project/cortical-surface-template/"
   ],
   "Species": "Homo sapiens",
-  "TemplateFlowVersion": "1.0.0",
+  "TemplateFlowVersion": "2.0.0",
   "cohort": {
     "28": {
-      "age": 28.0,
-      "units": "months"
+      "age": [
+        28,
+        28
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "29": {
-      "age": 29.0,
-      "units": "months"
+      "age": [
+        29,
+        29
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "30": {
-      "age": 30.0,
-      "units": "months"
+      "age": [
+        30,
+        30
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "31": {
-      "age": 31.0,
-      "units": "months"
+      "age": [
+        31,
+        31
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "32": {
-      "age": 32.0,
-      "units": "months"
+      "age": [
+        32,
+        32
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "33": {
-      "age": 33.0,
-      "units": "months"
+      "age": [
+        33,
+        33
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "34": {
-      "age": 34.0,
-      "units": "months"
+      "age": [
+        34,
+        34
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "35": {
-      "age": 35.0,
-      "units": "months"
+      "age": [
+        35,
+        35
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "36": {
-      "age": 36.0,
-      "units": "months"
+      "age": [
+        36,
+        36
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "37": {
-      "age": 37.0,
-      "units": "months"
+      "age": [
+        37,
+        37
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "38": {
-      "age": 38.0,
-      "units": "months"
+      "age": [
+        38,
+        38
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "39": {
-      "age": 39.0,
-      "units": "months"
+      "age": [
+        39,
+        39
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "40": {
-      "age": 40.0,
-      "units": "months"
+      "age": [
+        40,
+        40
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "41": {
-      "age": 41.0,
-      "units": "months"
+      "age": [
+        41,
+        41
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "42": {
-      "age": 42.0,
-      "units": "months"
+      "age": [
+        42,
+        42
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "43": {
-      "age": 43.0,
-      "units": "months"
+      "age": [
+        43,
+        43
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     },
     "44": {
-      "age": 44.0,
-      "units": "months"
+      "age": [
+        44,
+        44
+      ],
+      "units": "weeks",
+      "age_reference": "postmenstrual"
     }
   }
 }
