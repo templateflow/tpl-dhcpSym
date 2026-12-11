@@ -1,0 +1,8 @@
+## Fri Dec 11 00:00:00 2026 - hemisphere metadata of the registration spheres
+The AnatomicalStructurePrimary metadata of the 32 registration spheres (space-dhcpSym40) now
+name their hemisphere, CortexLeft or CortexRight, as their file names do
+(scripts/set_structure.py). The point sets of 28 of them said Invalid and those of the 4 spheres
+of weeks 39 and 41 had no metadata, so Connectome Workbench read all 32 as surfaces of no
+structure; the left sphere of cohort 44 also said CortexRight in the metadata of the file. The
+authors' files (dhcpSym_template.zip) are the same. Nothing else changes: the vertices, the
+triangles and the other metadata are the same.
